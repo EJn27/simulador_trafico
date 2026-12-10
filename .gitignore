@@ -1,0 +1,36 @@
+# Binarios y archivos de compilación
+*.exe
+*.dll
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+/bin/
+/obj/
+/build/
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*~
+*.log
+
+# Carpetas temporales de verificación local
+/.trafico-validacion-*/
+/.trafico-prueba-*/
+/.trafico-diagnostico-*/
+/.trafico-publicacion-*/
+
+# Estado local de los IDE
+*.layout
+*.depend
+.cbTemp/
+/.vscode/ipch/
+
+# Instalación local de herramientas
+/msys64/
+
+# Resultados generados por la simulación
+/resultados/

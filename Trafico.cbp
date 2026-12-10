@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+    <FileVersion major="1" minor="6" />
+    <Project>
+        <Option title="Trafico" />
+        <Option compiler="gcc" />
+        <Build>
+            <Target title="Debug">
+                <Option output="bin/Debug/Trafico" prefix_auto="1" extension_auto="1" />
+                <Option working_dir="$(PROJECT_DIR)" />
+                <Option object_output="obj/Debug/" />
+                <Option type="1" />
+                <Option compiler="gcc" />
+                <Compiler>
+                    <Add option="-g" />
+                </Compiler>
+            </Target>
+            <Target title="Release">
+                <Option output="bin/Release/Trafico" prefix_auto="1" extension_auto="1" />
+                <Option working_dir="$(PROJECT_DIR)" />
+                <Option object_output="obj/Release/" />
+                <Option type="1" />
+                <Option compiler="gcc" />
+                <Compiler>
+                    <Add option="-O2" />
+                    <Add option="-DNDEBUG" />
+                </Compiler>
+            </Target>
+        </Build>
+        <Compiler>
+            <Add option="-std=c++17" />
+            <Add directory="C:/msys64/ucrt64/include" />
+        </Compiler>
+        <Linker>
+            <Add library="sfml-graphics" />
+            <Add library="sfml-window" />
+            <Add library="sfml-system" />
+            <Add directory="C:/msys64/ucrt64/lib" />
+        </Linker>
+        <Unit filename="main.cpp">
+            <Option compilerVar="CPP" />
+        </Unit>
+        <Extensions />
+    </Project>
+</CodeBlocks_project_file>
